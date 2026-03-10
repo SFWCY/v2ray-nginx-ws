@@ -6,6 +6,22 @@
   },
   "inbounds": [
     {
+      "port": 51088,
+      "listen": "0.0.0.0",
+      "protocol": "socks",
+      "settings": {
+        "auth": "password",
+        "accounts": [
+          {
+            "user": "YOUR_SOCKS5_USER",
+            "pass": "YOUR_SOCKS5_PASS"
+          }
+        ],
+        "udp": true,
+        "ip": "0.0.0.0"
+      }
+    },
+    {
       "port": 10086,
       "listen": "127.0.0.1",
       "protocol": "vmess",
